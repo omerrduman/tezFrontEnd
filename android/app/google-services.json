@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242075462447",
+    "project_id": "haberguven-99b61",
+    "storage_bucket": "haberguven-99b61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242075462447:android:09488ef4b95eb801244fda",
+        "android_client_info": {
+          "package_name": "com.example.haber_guven"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb38SavfZVS1I5WEJwA4STZs93FPNBsMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
